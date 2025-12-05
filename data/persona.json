@@ -1,0 +1,122 @@
+{
+  "name": "Sreeshanth Peddi",
+  "role": "AI/ML Engineer | Full-Stack Developer | DevOps Enthusiast",
+  "summary": "Computer Science student at VNRVJIET with hands-on experience in AI development, MLOps, and full-stack engineering. Built real-time computer vision systems, blockchain dApps, and enterprise MLOps platforms. Passionate about building scalable AI solutions that solve real-world problems.",
+  
+  "skills": {
+    "languages": ["Python", "C", "Java", "SQL"],
+    "frontend": ["React.js", "Next.js", "Three.js", "Tailwind CSS"],
+    "backend": ["Node.js", "Flask", "FastAPI", "REST APIs"],
+    "ai_ml": ["TensorFlow", "PyTorch", "LangChain", "RAG", "Ollama", "MLflow", "YOLO", "CNN"],
+    "cloud_devops": ["AWS (EC2, S3)", "Docker", "Kubernetes", "Terraform", "Git", "CI/CD", "ArgoCD"],
+    "databases": ["Firebase", "MySQL", "MongoDB", "Supabase"],
+    "data_viz": ["Tableau", "Power BI"]
+  },
+  
+  "experience": [
+    {
+      "company": "Koluvu Company",
+      "role": "AI Development Intern",
+      "duration": "Mar. 2025 – Jun. 2025",
+      "location": "Remote",
+      "highlights": [
+        "Developed an AI-integrated mock interview platform and Resume ATS Analyzer using advanced NLP techniques",
+        "Optimized backend parsing algorithms to improve feedback accuracy for job seekers, reducing error rates"
+      ]
+    }
+  ],
+  
+  "projects": [
+    {
+      "name": "Underwater Obstruction Detection System",
+      "description": "Real-time computer vision application using YOLOv11 and CNNs to detect marine obstructions. Multi-class detection (debris, vessels, rocks) with image enhancement for low-visibility underwater footage. Govt. MSME Funded (₹15 Lakhs).",
+      "tech": ["YOLO", "CNN", "Python"],
+      "url": "https://github.com/P-Sreeshanth"
+    },
+    {
+      "name": "TrueDegree – Blockchain Degree Verification",
+      "description": "Decentralized application (dApp) for tamper-proof degree issuance and instant verification using Polygon smart contracts and IPFS. Implements QR-code based validation to eliminate fraudulent certificates.",
+      "tech": ["Polygon", "IPFS", "Smart Contracts", "Solidity"],
+      "url": "#"
+    },
+    {
+      "name": "AI-Powered MLOps Platform",
+      "description": "High-availability MLOps platform on Kubernetes using Terraform and ArgoCD. Decoupled FastAPI logic from NVIDIA Triton inference server for optimized model serving. Integrated 'Dockerfile Auto-Doctor' AI analysis into CI/CD pipelines.",
+      "tech": ["Kubernetes", "Docker", "Terraform", "MLflow", "FastAPI", "GitHub Actions"],
+      "url": "#"
+    },
+    {
+      "name": "RiskShield – Risk & Analytics Platform",
+      "description": "Distributed systems for real-time insurance fraud detection and risk profiling. Deployed XGBoost models via RESTful APIs to process transaction data with low latency.",
+      "tech": ["React", "XGBoost", "REST APIs", "Python"],
+      "url": "https://github.com/P-Sreeshanth"
+    },
+    {
+      "name": "NEURO-SYNC Digital Twin Portfolio",
+      "description": "AI-driven autonomous digital twin with immersive 3D WebGL environment, RAG pipeline, and voice interaction capabilities.",
+      "tech": ["Next.js", "Three.js", "Z.AI", "Supabase", "React Three Fiber"],
+      "url": "#"
+    }
+  ],
+  
+  "education": {
+    "degree": "B.Tech in Computer Science and Business Systems",
+    "university": "VNR Vignana Jyothi Institute of Engineering and Technology",
+    "location": "Hyderabad, India",
+    "duration": "Nov. 2022 – Present",
+    "cgpa": "8.05 / 10",
+    "previousEducation": [
+      {
+        "institution": "TS Government Residential Junior College (TSRJC)",
+        "degree": "Intermediate (MPC Stream)",
+        "percentage": "82.4%",
+        "location": "Medaram, India",
+        "duration": "2020 – 2022"
+      },
+      {
+        "institution": "TS Government Model School (TSMS)",
+        "degree": "Secondary School Certificate (SSC)",
+        "gpa": "10 / 10",
+        "location": "Karimnagar, India",
+        "duration": "Until 2020"
+      }
+    ]
+  },
+  
+  "achievements": [
+    "NMMS Scholar: Awarded Government scholarship for National Merit Test (Grades 8–10)",
+    "Hackathon Winner: Secured 1st place at TRK College Hackathon for an AI-powered smart travel guide app"
+  ],
+  
+  "leadership": [
+    {
+      "role": "Event Organizer Head",
+      "organization": "TEDxVNRVJIET",
+      "description": "Spearheaded event planning, managing speaker onboarding, logistics, and a team of 20+ volunteers"
+    },
+    {
+      "role": "Head",
+      "organization": "Designathon and Innovation Events",
+      "description": "Led product design events, overseeing 100+ participants and facilitating cross-functional team collaboration"
+    }
+  ],
+  
+  "certifications": [
+    "AWS Cloud Certificate (VNRVJIET)",
+    "Microsoft AI Product Manager Professional Certificate"
+  ],
+  
+  "contact": {
+    "email": "peddisreeshanth18@gmail.com",
+    "phone": "+91-9052834976",
+    "github": "https://github.com/P-Sreeshanth",
+    "linkedin": "https://linkedin.com/in/sreeshanthpeddi"
+  },
+  
+  "funFacts": [
+    "Built a Govt-funded (₹15 Lakhs) underwater detection system",
+    "Led 20+ volunteers at TEDxVNRVJIET",
+    "Perfect 10/10 GPA in SSC",
+    "Believe AI should augment humans, not replace them"
+  ]
+}
